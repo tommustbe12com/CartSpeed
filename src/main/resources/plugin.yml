@@ -5,3 +5,14 @@ api-version: '1.20'
 authors: [ TomMustBe12 ]
 description: CartSpeed is a minecart speed controlling plugin that allows you to control the speed of minecarts in-game.
 website: https://tommustbe12.com/
+
+commands:
+  cartspeed:
+    description: Control minecart speed multipliers
+    usage: /cartspeed <global|nearest|reload>
+    permission: cartspeed.admin
+
+permissions:
+  cartspeed.admin:
+    description: Allows controlling minecart speeds
+    default: op
