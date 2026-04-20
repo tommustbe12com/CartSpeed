@@ -1,0 +1,5 @@
+global-multiplier: 1.0
+
+# Per-minecart multipliers (by UUID). These override the global multiplier.
+minecarts: {}
+
